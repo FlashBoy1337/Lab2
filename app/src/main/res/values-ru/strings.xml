@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Галерея Арт-Пространство</string>
+
+    <!-- Названия картин -->
+    <string name="art1_title">Звездная ночь</string>
+    <string name="art1_author">Винсент Ван Гог (1889)</string>
+
+    <string name="art2_title">Мона Лиза</string>
+    <string name="art2_author">Леонардо да Винчи (1503)</string>
+
+    <string name="art3_title">Большая волна в Канагаве</string>
+    <string name="art3_author">Кацусика Хокусай (1831)</string>
+
+    <string name="art4_title">Водяные лилии</string>
+    <string name="art4_author">Клод Моне (1919)</string>
+
+    <string name="art5_title">Девятый вал</string>
+    <string name="art5_author">Иван Айвазовский (1850)</string>
+
+    <!-- Кнопки -->
+    <string name="btn_previous">Назад</string>
+    <string name="btn_next">Вперед</string>
+</resources>

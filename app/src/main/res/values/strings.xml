@@ -1,3 +1,23 @@
 <resources>
-    <string name="app_name">Lab2</string>
+    <string name="app_name">Art Space Gallery</string>
+
+    <!-- Artwork Titles -->
+    <string name="art1_title">The Starry Night</string>
+    <string name="art1_author">Vincent van Gogh (1889)</string>
+
+    <string name="art2_title">Mona Lisa</string>
+    <string name="art2_author">Leonardo da Vinci (1503)</string>
+
+    <string name="art3_title">The Great Wave off Kanagawa</string>
+    <string name="art3_author">Katsushika Hokusai (1831)</string>
+
+    <string name="art4_title">Water Lilies</string>
+    <string name="art4_author">Claude Monet (1919)</string>
+
+    <string name="art5_title">The Ninth Wave</string>
+    <string name="art5_author">Ivan Aivazovsky (1850)</string>
+
+    <!-- Buttons -->
+    <string name="btn_previous">Previous</string>
+    <string name="btn_next">Next</string>
 </resources>
